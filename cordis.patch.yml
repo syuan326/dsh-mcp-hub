@@ -1,0 +1,10 @@
+# DeepSeek Harness bundle patch for dsh-mcp-hub
+# 在「设置 → MCP Hub」中管理 MCP 服务、按需加载、工具集预设、Schema 体积与调用审计
+# 不占用左右侧边栏空间
+- insert:
+    - id: mcp-hub
+      name: MCP 管理中心
+      config:
+        profile: web
+        protectSelfTools: true
+        maxAuditLogs: 120
