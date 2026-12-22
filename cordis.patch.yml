@@ -3,7 +3,7 @@
 # 不占用左右侧边栏空间
 - insert:
     - id: mcp-hub
-      name: MCP 管理中心
+      name: dsh-mcp-hub
       config:
         profile: web
         protectSelfTools: true
